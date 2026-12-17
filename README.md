@@ -9,14 +9,11 @@ The model ranks or drafts; deterministic code checks eligibility, validates the 
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| [**Santa Staffing Console**](https://github.com/jingzhanAI/santa-staffing-console) | When an elf calls out sick, code decides who is *eligible*, an LLM only ranks them, and a person approves. No eligible elf means the model is never called. Stale suggestions are marked out of date. Includes a demo video and 11 screenshots. | FastAPI, SQLite, Docker, pytest (82 tests) |
-| [**SAS Agentic AI System**](https://github.com/jingzhanAI/SAS-Agentic-AI-system) | Agents that diagnose, repair, audit and check SAS 9.4 code in CI. Live evaluation: 5 planted SQL faults, all repaired queries matched the SAS reference, with an independent critic and a negative control. | Python, Claude API, SAS 9.4, GitHub Actions |
-| [**SAS Workflow Automation**](https://github.com/jingzhanAI/SAS-Workflow-Automation) | The pipeline those agents run in: data quality gates, independent statistical recalculation, job recovery, performance benchmark, versioned releases. | SAS 9.4, Python, PowerShell, GitHub Actions |
 | [**Fur Verdict**](https://github.com/jingzhanAI/fur-verdict-showcase) ([live](https://fur-verdict.jennymy005.workers.dev/)) | A playful AI courtroom for everyday disagreements. Model writes, server decides: strict JSON contract, per-device and global daily AI-call caps, prompt-injection-aware design. Source is private; the showcase has the architecture. | Cloudflare Workers + KV, Anthropic API |
 | [**Hotel Operations Console**](https://github.com/jingzhanAI/hotel-operations-console) | Read-only operations workspace with role-based access, rebuilt on an open stack from a functional spec, with synthetic data and CI. | React, TypeScript, FastAPI, PostgreSQL, Docker Compose |
-| [**JDI: Judicial Data Intelligence**](https://github.com/jingzhanAI/JDI) | Early stage: validates monthly county court statistics and flags unusual months. Never rules on a case. | FastAPI, PostgreSQL |
-
-[Agentic AI System](https://github.com/jingzhanAI/Agentic-AI-system) is the map that links the agent projects.
+| [**SAS Workflow Automation**](https://github.com/jingzhanAI/SAS-Workflow-Automation) | The pipeline those agents run in: data quality gates, independent statistical recalculation, job recovery, performance benchmark, versioned releases. | SAS 9.4, Python, PowerShell, GitHub Actions |
+| [**SAS Agentic AI System**](https://github.com/jingzhanAI/SAS-Agentic-AI-system) | Agents that diagnose, repair, audit and check SAS 9.4 code in CI. Live evaluation: 5 planted SQL faults, all repaired queries matched the SAS reference, with an independent critic and a negative control. | Python, Claude API, SAS 9.4, GitHub Actions |
+| [**Santa Staffing Console**](https://github.com/jingzhanAI/santa-staffing-console) | When an elf calls out sick, code decides who is *eligible*, an LLM only ranks them, and a person approves. No eligible elf means the model is never called. Stale suggestions are marked out of date. Includes a demo video and 11 screenshots. | FastAPI, SQLite, Docker, pytest (82 tests) |
 
 <a href="https://github.com/jingzhanAI/santa-staffing-console">
 <img src="https://raw.githubusercontent.com/jingzhanAI/santa-staffing-console/main/docs/img/01-review-inbox.png" alt="Santa Staffing Console review inbox: ranked replacements with the rule evidence behind each" width="720">
